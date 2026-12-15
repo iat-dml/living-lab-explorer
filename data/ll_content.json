@@ -2,7 +2,7 @@
   "east-brandenburg": {
     "slug": "east-brandenburg",
     "manager": { "name": "Julia Gunnoltz", "email": "Julia.Gunnoltz@zalf.de" },
-    "nuts3": ["DE409"],
+    "nuts3": ["DE409", "DE40C"],
     "num": "01",
     "order": 1,
     "region": { "en": "Brandenburg", "de": "Brandenburg" },

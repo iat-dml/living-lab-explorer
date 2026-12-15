@@ -67,7 +67,7 @@
             "de": "ha",
             "en": "ha"
           },
-          "value": 115236.0
+          "value": 178484.0
         },
         {
           "genesisTable": "41141-04-02-4",
@@ -77,7 +77,7 @@
             "de": "Anzahl",
             "en": "count"
           },
-          "value": 469.0
+          "value": 785.0
         },
         {
           "genesisTable": "41141-04-02-4",
@@ -87,7 +87,7 @@
             "de": "ha",
             "en": "ha"
           },
-          "value": 266.3
+          "value": 257.85
         },
         {
           "genesisTable": "41141-04-02-4",
@@ -97,12 +97,12 @@
             "de": "%",
             "en": "%"
           },
-          "value": 7.9
+          "value": 10.2
         }
       ],
       "climate": [
         {
-          "delta": 1135.0,
+          "delta": 1148.0,
           "deltaHorizon": "2071-2100",
           "deltaUnit": {
             "de": "°C·d",
@@ -115,7 +115,7 @@
             "de": "°C·d",
             "en": "°C·d"
           },
-          "value": 2011.0
+          "value": 2040.0
         },
         {
           "delta": 4.1,
@@ -131,10 +131,10 @@
             "de": "°C",
             "en": "°C"
           },
-          "value": 9.3
+          "value": 9.4
         },
         {
-          "delta": 3.0,
+          "delta": 3.1,
           "deltaHorizon": "2071-2100",
           "deltaUnit": {
             "de": "%",
@@ -147,10 +147,10 @@
             "de": "mm",
             "en": "mm"
           },
-          "value": 573.0
+          "value": 587.0
         },
         {
-          "delta": -5.1,
+          "delta": -5.2,
           "deltaHorizon": "2071-2100",
           "deltaUnit": {
             "de": "%",
@@ -163,7 +163,7 @@
             "de": "mm",
             "en": "mm"
           },
-          "value": 186.0
+          "value": 188.0
         }
       ],
       "economic": [
@@ -175,7 +175,7 @@
             "de": "Personen",
             "en": "persons"
           },
-          "value": 197785.0
+          "value": 378284.0
         },
         {
           "genesisTable": "82000-01-01-4",
@@ -185,7 +185,7 @@
             "de": "EUR",
             "en": "EUR"
           },
-          "value": 29186.0
+          "value": 36610.5
         },
         {
           "genesisTable": "13211-02-05-4",
@@ -195,7 +195,7 @@
             "de": "%",
             "en": "%"
           },
-          "value": 5.9
+          "value": 6.25
         },
         {
           "genesisTable": "82000-07-01-4",
@@ -205,7 +205,7 @@
             "de": "EUR",
             "en": "EUR"
           },
-          "value": 27944.0
+          "value": 27726.0
         }
       ],
       "landscape": [
@@ -217,7 +217,7 @@
             "de": "ha",
             "en": "ha"
           },
-          "value": 50282.0
+          "value": 158068.0
         },
         {
           "genesisTable": null,
@@ -227,7 +227,7 @@
             "de": "ha",
             "en": "ha"
           },
-          "value": 53054.8
+          "value": 75562.2
         },
         {
           "genesisTable": null,
@@ -237,7 +237,7 @@
             "de": "ha",
             "en": "ha"
           },
-          "value": 9656.9
+          "value": 23538.5
         },
         {
           "genesisTable": "33111-01-02-4",
@@ -247,7 +247,7 @@
             "de": "%",
             "en": "%"
           },
-          "value": 11.5
+          "value": 10.8
         }
       ],
       "soil": [
@@ -279,7 +279,7 @@
             "de": "1000 cbm",
             "en": "1000 m3"
           },
-          "value": 12927.0
+          "value": 15956.0
         }
       ]
     },
@@ -341,7 +341,8 @@
     },
     "num": "01",
     "nuts3": [
-      "DE409"
+      "DE409",
+      "DE40C"
     ],
     "order": 1,
     "outlineColor": "#eb5b25",
@@ -931,7 +932,7 @@
             "de": "ha",
             "en": "ha"
           },
-          "value": 93449.7
+          "value": 93449.8
         },
         {
           "genesisTable": null,
@@ -941,7 +942,7 @@
             "de": "ha",
             "en": "ha"
           },
-          "value": 4475.8
+          "value": 4475.7
         },
         {
           "genesisTable": "33111-01-02-4",

@@ -1,17 +1,17 @@
 {
   "_meta": {
-    "computed_at": "2026-11-04T13:49:55.420694Z",
+    "computed_at": "2026-12-15T17:39:01.941984Z",
     "input_pattern": "data/geojson/protected-areas-{slug}.geojson",
     "metric_crs": "EPSG:25832",
     "source": "bfn_wfs"
   },
   "east-brandenburg": {
-    "natura2000_feature_count": 204,
-    "natura2000_ha": 53054.8,
-    "natura2000_source_sum_ha": 593632.0,
-    "nature_reserves_feature_count": 151,
-    "nature_reserves_ha": 9656.9,
-    "nature_reserves_source_sum_ha": 79486.20000000001
+    "natura2000_feature_count": 117,
+    "natura2000_ha": 75562.2,
+    "natura2000_source_sum_ha": 242006.2,
+    "nature_reserves_feature_count": 92,
+    "nature_reserves_ha": 23538.5,
+    "nature_reserves_source_sum_ha": 30260.400000000005
   },
   "havelland": {
     "natura2000_feature_count": 50,
@@ -22,12 +22,12 @@
     "nature_reserves_source_sum_ha": 23847.300000000003
   },
   "hessian-low-mountain": {
-    "natura2000_feature_count": 173,
-    "natura2000_ha": 93449.7,
-    "natura2000_source_sum_ha": 281257.0,
-    "nature_reserves_feature_count": 189,
-    "nature_reserves_ha": 4475.8,
-    "nature_reserves_source_sum_ha": 9570.0
+    "natura2000_feature_count": 118,
+    "natura2000_ha": 93449.8,
+    "natura2000_source_sum_ha": 209190.10000000003,
+    "nature_reserves_feature_count": 125,
+    "nature_reserves_ha": 4475.7,
+    "nature_reserves_source_sum_ha": 5698.5999999999985
   },
   "north-hessian-loess": {
     "natura2000_feature_count": 100,
