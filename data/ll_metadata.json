@@ -29,7 +29,7 @@
       },
       "tagline": "Multifunktionale und vielfältige Ackerbausysteme"
     },
-    "destatisRetrievedAt": "2026-11-04",
+    "destatisRetrievedAt": "2026-12-15",
     "en": {
       "name": "East Brandenburg",
       "narrative": {
@@ -67,7 +67,7 @@
             "de": "ha",
             "en": "ha"
           },
-          "value": 252996.0
+          "value": 115236.0
         },
         {
           "genesisTable": "41141-04-02-4",
@@ -77,7 +77,7 @@
             "de": "Anzahl",
             "en": "count"
           },
-          "value": 1374.0
+          "value": 469.0
         },
         {
           "genesisTable": "41141-04-02-4",
@@ -87,7 +87,7 @@
             "de": "ha",
             "en": "ha"
           },
-          "value": 220.7
+          "value": 266.3
         },
         {
           "genesisTable": "41141-04-02-4",
@@ -97,7 +97,7 @@
             "de": "%",
             "en": "%"
           },
-          "value": 12.4
+          "value": 7.9
         }
       ],
       "climate": [
@@ -175,7 +175,7 @@
             "de": "Personen",
             "en": "persons"
           },
-          "value": 704008.0
+          "value": 197785.0
         },
         {
           "genesisTable": "82000-01-01-4",
@@ -185,7 +185,7 @@
             "de": "EUR",
             "en": "EUR"
           },
-          "value": 35417.25
+          "value": 29186.0
         },
         {
           "genesisTable": "13211-02-05-4",
@@ -195,7 +195,7 @@
             "de": "%",
             "en": "%"
           },
-          "value": 6.25
+          "value": 5.9
         },
         {
           "genesisTable": "82000-07-01-4",
@@ -205,7 +205,7 @@
             "de": "EUR",
             "en": "EUR"
           },
-          "value": 26526.75
+          "value": 27944.0
         }
       ],
       "landscape": [
@@ -217,7 +217,7 @@
             "de": "ha",
             "en": "ha"
           },
-          "value": 278900.0
+          "value": 50282.0
         },
         {
           "genesisTable": null,
@@ -247,7 +247,7 @@
             "de": "%",
             "en": "%"
           },
-          "value": 11.4
+          "value": 11.5
         }
       ],
       "soil": [
@@ -279,7 +279,7 @@
             "de": "1000 cbm",
             "en": "1000 m3"
           },
-          "value": 20656.0
+          "value": 12927.0
         }
       ]
     },
@@ -381,7 +381,7 @@
       },
       "tagline": "Klimaschutz und Grünlandnutzung in Niedermoorregionen"
     },
-    "destatisRetrievedAt": "2026-11-04",
+    "destatisRetrievedAt": "2026-12-15",
     "en": {
       "name": "Havelland",
       "narrative": {
@@ -557,7 +557,7 @@
             "de": "EUR",
             "en": "EUR"
           },
-          "value": 26615.0
+          "value": 27406.0
         }
       ],
       "landscape": [
@@ -733,7 +733,7 @@
       },
       "tagline": "Integrierte Pflanze-Tier-Agrarsysteme"
     },
-    "destatisRetrievedAt": "2026-11-04",
+    "destatisRetrievedAt": "2026-12-15",
     "en": {
       "name": "Hessian Low Mountain Range",
       "narrative": {
@@ -771,7 +771,7 @@
             "de": "ha",
             "en": "ha"
           },
-          "value": 113215.0
+          "value": 60920.0
         },
         {
           "genesisTable": "41141-04-02-4",
@@ -781,7 +781,7 @@
             "de": "Anzahl",
             "en": "count"
           },
-          "value": 3832.0
+          "value": 2164.0
         },
         {
           "genesisTable": "41141-04-02-4",
@@ -791,7 +791,7 @@
             "de": "ha",
             "en": "ha"
           },
-          "value": 54.32
+          "value": 55.17
         },
         {
           "genesisTable": "41141-04-02-4",
@@ -801,7 +801,7 @@
             "de": "%",
             "en": "%"
           },
-          "value": 23.1
+          "value": 24.7
         }
       ],
       "climate": [
@@ -879,7 +879,7 @@
             "de": "Personen",
             "en": "persons"
           },
-          "value": 1041453.0
+          "value": 530219.0
         },
         {
           "genesisTable": "82000-01-01-4",
@@ -889,7 +889,7 @@
             "de": "EUR",
             "en": "EUR"
           },
-          "value": 43153.6
+          "value": 39241.67
         },
         {
           "genesisTable": "13211-02-05-4",
@@ -899,7 +899,7 @@
             "de": "%",
             "en": "%"
           },
-          "value": 5.34
+          "value": 5.27
         },
         {
           "genesisTable": "82000-07-01-4",
@@ -909,7 +909,7 @@
             "de": "EUR",
             "en": "EUR"
           },
-          "value": 26575.6
+          "value": 29952.33
         }
       ],
       "landscape": [
@@ -921,7 +921,7 @@
             "de": "ha",
             "en": "ha"
           },
-          "value": 214513.0
+          "value": 133239.0
         },
         {
           "genesisTable": null,
@@ -951,7 +951,7 @@
             "de": "%",
             "en": "%"
           },
-          "value": 15.0
+          "value": 14.3
         }
       ],
       "soil": [
@@ -983,7 +983,7 @@
             "de": "1000 cbm",
             "en": "1000 m3"
           },
-          "value": 2244.0
+          "value": 1116.0
         }
       ]
     },
@@ -1087,7 +1087,7 @@
       },
       "tagline": "Intensivierter ökologischer Landbau"
     },
-    "destatisRetrievedAt": "2026-11-04",
+    "destatisRetrievedAt": "2026-12-15",
     "en": {
       "name": "North Hessian Loess Plain",
       "narrative": {
@@ -1263,7 +1263,7 @@
             "de": "EUR",
             "en": "EUR"
           },
-          "value": 26456.0
+          "value": 29427.0
         }
       ],
       "landscape": [
@@ -1440,7 +1440,7 @@
       },
       "tagline": "Multifunktionale und klimaresiliente Weinbausysteme"
     },
-    "destatisRetrievedAt": "2026-11-04",
+    "destatisRetrievedAt": "2026-12-15",
     "en": {
       "name": "Rheingau",
       "narrative": {
@@ -1616,7 +1616,7 @@
             "de": "EUR",
             "en": "EUR"
           },
-          "value": 29344.0
+          "value": 31610.67
         }
       ],
       "landscape": [
