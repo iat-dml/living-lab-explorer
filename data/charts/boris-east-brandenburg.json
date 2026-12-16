@@ -1,6 +1,6 @@
 {
   "chart_type": "bar",
-  "generated_at": "2026-08-17T13:17:29.969321Z",
+  "generated_at": "2026-12-15T17:06:53.353076Z",
   "layer_id": "economic",
   "ll_slug": "east-brandenburg",
   "mock": false,
@@ -10,48 +10,40 @@
         "de": "gemischte Baufl.",
         "en": "Mixed building land"
       },
-      "pct": 50.9,
-      "value": 3666
+      "pct": 50.6,
+      "value": 7723
     },
     {
       "label": {
         "de": "Wohnbauflaeche",
         "en": "Residential building land"
       },
-      "pct": 17.4,
-      "value": 1251
-    },
-    {
-      "label": {
-        "de": "gewerbliche Baufl.",
-        "en": "Commercial building land"
-      },
-      "pct": 10.7,
-      "value": 772
+      "pct": 15.9,
+      "value": 2420
     },
     {
       "label": {
         "de": "Sondergebiet fuer Erholung",
         "en": "Special recreation area"
       },
-      "pct": 6.5,
-      "value": 465
+      "pct": 11.3,
+      "value": 1726
+    },
+    {
+      "label": {
+        "de": "gewerbliche Baufl.",
+        "en": "Commercial building land"
+      },
+      "pct": 8.8,
+      "value": 1335
     },
     {
       "label": {
         "de": "Freizeitgartenfl.",
         "en": "Recreational garden"
       },
-      "pct": 5.7,
+      "pct": 2.7,
       "value": 413
-    },
-    {
-      "label": {
-        "de": "reines Wohngebiet",
-        "en": "Pure residential area"
-      },
-      "pct": 2.3,
-      "value": 169
     },
     {
       "label": {
@@ -59,7 +51,7 @@
         "en": "Arable land"
       },
       "pct": 2.0,
-      "value": 147
+      "value": 308
     },
     {
       "label": {
@@ -67,52 +59,108 @@
         "en": "Forestry land"
       },
       "pct": 2.0,
-      "value": 145
+      "value": 310
     },
     {
       "label": {
         "de": "Gruenland",
         "en": "Grassland"
       },
-      "pct": 1.9,
-      "value": 139
-    },
-    {
-      "label": {
-        "de": "Sonderbaufl.",
-        "en": "Special-purpose building land"
-      },
-      "pct": 0.2,
-      "value": 11
-    },
-    {
-      "label": {
-        "de": "Gewerbegebiet",
-        "en": "Commercial area"
-      },
-      "pct": 0.1,
-      "value": 5
+      "pct": 2.0,
+      "value": 299
     },
     {
       "label": {
         "de": "allgemeines Wohngebiet",
         "en": "General residential area"
       },
-      "pct": 0.1,
-      "value": 7
+      "pct": 1.7,
+      "value": 259
+    },
+    {
+      "label": {
+        "de": "reines Wohngebiet",
+        "en": "Pure residential area"
+      },
+      "pct": 1.3,
+      "value": 191
+    },
+    {
+      "label": {
+        "de": "Industriegebiet",
+        "en": "Industrial area"
+      },
+      "pct": 0.6,
+      "value": 92
+    },
+    {
+      "label": {
+        "de": "Gewerbegebiet",
+        "en": "Commercial area"
+      },
+      "pct": 0.4,
+      "value": 60
+    },
+    {
+      "label": {
+        "de": "Kerngebiet",
+        "en": "Core/urban-centre area"
+      },
+      "pct": 0.3,
+      "value": 43
     },
     {
       "label": {
         "de": "Mischgebiet",
         "en": "Mixed-use area"
       },
+      "pct": 0.2,
+      "value": 28
+    },
+    {
+      "label": {
+        "de": "sonstige Sondergebiete",
+        "en": "Other special-purpose area"
+      },
+      "pct": 0.2,
+      "value": 24
+    },
+    {
+      "label": {
+        "de": "Sonderbaufl.",
+        "en": "Special-purpose building land"
+      },
       "pct": 0.1,
-      "value": 7
+      "value": 11
+    },
+    {
+      "label": {
+        "de": "Campingplatz",
+        "en": "Campsite"
+      },
+      "pct": 0.0,
+      "value": 1
     },
     {
       "label": {
         "de": "Baufl. fuer Gemeinbedarf",
         "en": "Public-facility building land"
+      },
+      "pct": 0.0,
+      "value": 1
+    },
+    {
+      "label": {
+        "de": "Kleinsiedlungsgebiet",
+        "en": "Small-holdings settlement area"
+      },
+      "pct": 0.0,
+      "value": 4
+    },
+    {
+      "label": {
+        "de": "Dorfgebiet",
+        "en": "Village area"
       },
       "pct": 0.0,
       "value": 1

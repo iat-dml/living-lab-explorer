@@ -1,6 +1,6 @@
 {
   "chart_type": "bar",
-  "generated_at": "2026-08-17T13:17:14.017130Z",
+  "generated_at": "2026-12-15T17:06:44.128518Z",
   "layer_id": "landscape",
   "ll_slug": "east-brandenburg",
   "mock": false,
@@ -10,56 +10,56 @@
         "de": "Ackerland",
         "en": "Cropland"
       },
-      "pct": 57.2,
-      "value": 142864.8
+      "pct": 44.2,
+      "value": 218286.7
     },
     {
       "label": {
         "de": "Wald",
         "en": "Forest"
       },
-      "pct": 27.6,
-      "value": 68904.6
+      "pct": 40.9,
+      "value": 201965.5
     },
     {
       "label": {
         "de": "Siedlung",
         "en": "Settlement"
       },
-      "pct": 8.3,
-      "value": 20671.8
+      "pct": 7.4,
+      "value": 36307.5
     },
     {
       "label": {
         "de": "Gruenland",
         "en": "Grassland"
       },
-      "pct": 4.4,
-      "value": 10971.3
+      "pct": 4.3,
+      "value": 21366.8
     },
     {
       "label": {
         "de": "Wasser",
         "en": "Water"
       },
-      "pct": 2.3,
-      "value": 5664.5
+      "pct": 3.0,
+      "value": 14649.2
     },
     {
       "label": {
         "de": "Feuchtgebiet",
         "en": "Wetland"
       },
-      "pct": 0.2,
-      "value": 539.9
+      "pct": 0.1,
+      "value": 715.6
     },
     {
       "label": {
         "de": "Offenboden",
         "en": "Bare ground"
       },
-      "pct": 0.1,
-      "value": 160.6
+      "pct": 0.04,
+      "value": 181.4
     }
   ],
   "source": "io-lulc-landcover",

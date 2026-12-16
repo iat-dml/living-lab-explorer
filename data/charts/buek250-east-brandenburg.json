@@ -1,6 +1,6 @@
 {
   "chart_type": "bar",
-  "generated_at": "2026-08-17T13:17:20.156592Z",
+  "generated_at": "2026-12-15T17:06:48.045530Z",
   "layer_id": "soil",
   "ll_slug": "east-brandenburg",
   "mock": false,
@@ -11,8 +11,8 @@
         "de": "Braunerden",
         "en": "Brown soils"
       },
-      "pct": 54.3,
-      "value": 117065.4
+      "pct": 63.6,
+      "value": 280539.7
     },
     {
       "group_key": "gley-soils",
@@ -20,8 +20,8 @@
         "de": "Gleye",
         "en": "Gley soils"
       },
-      "pct": 17.9,
-      "value": 38512.7
+      "pct": 12.8,
+      "value": 56630.9
     },
     {
       "group_key": "stagnic-soils",
@@ -29,8 +29,8 @@
         "de": "Stauwasserböden",
         "en": "Stagnic soils"
       },
-      "pct": 14.4,
-      "value": 30974.0
+      "pct": 7.5,
+      "value": 33100.5
     },
     {
       "group_key": "luvisols",
@@ -38,8 +38,8 @@
         "de": "Lessivés",
         "en": "Luvisols"
       },
-      "pct": 7.8,
-      "value": 16868.6
+      "pct": 6.8,
+      "value": 29879.6
     },
     {
       "group_key": "fens",
@@ -47,17 +47,8 @@
         "de": "Niedermoore",
         "en": "Fens"
       },
-      "pct": 2.9,
-      "value": 6342.8
-    },
-    {
-      "group_key": "water-area",
-      "label": {
-        "de": "Gewässer",
-        "en": "Water area"
-      },
-      "pct": 1.1,
-      "value": 2293.3
+      "pct": 3.7,
+      "value": 16174.5
     },
     {
       "group_key": "ah-c-soils",
@@ -65,35 +56,17 @@
         "de": "Ah/C-Böden",
         "en": "Ah/C soils"
       },
-      "pct": 0.6,
-      "value": 1290.8
+      "pct": 2.7,
+      "value": 12090.0
     },
     {
-      "group_key": "special-area",
+      "group_key": "water-area",
       "label": {
-        "de": "Sonderfläche",
-        "en": "Special area"
+        "de": "Gewässer",
+        "en": "Water area"
       },
-      "pct": 0.5,
-      "value": 1167.4
-    },
-    {
-      "group_key": "initial-soils",
-      "label": {
-        "de": "Rohböden",
-        "en": "Initial soils"
-      },
-      "pct": 0.2,
-      "value": 428.5
-    },
-    {
-      "group_key": "podzols",
-      "label": {
-        "de": "Podsole",
-        "en": "Podzols"
-      },
-      "pct": 0.2,
-      "value": 409.6
+      "pct": 1.7,
+      "value": 7701.3
     },
     {
       "group_key": "sealed-surfaces",
@@ -101,8 +74,44 @@
         "de": "versiegelte Flächen",
         "en": "Sealed surfaces"
       },
+      "pct": 0.4,
+      "value": 1614.1
+    },
+    {
+      "group_key": "special-area",
+      "label": {
+        "de": "Sonderfläche",
+        "en": "Special area"
+      },
+      "pct": 0.4,
+      "value": 1893.8
+    },
+    {
+      "group_key": "initial-soils",
+      "label": {
+        "de": "Rohböden",
+        "en": "Initial soils"
+      },
       "pct": 0.1,
-      "value": 268.1
+      "value": 619.1
+    },
+    {
+      "group_key": "podzols",
+      "label": {
+        "de": "Podsole",
+        "en": "Podzols"
+      },
+      "pct": 0.1,
+      "value": 409.6
+    },
+    {
+      "group_key": "sealed-surfaces-with-pararendzinen-and-loose-syroseme-from-kippsubstraten-sand-bfromchutt-over-schotter-oder-niederungs-oder-flusssand",
+      "label": {
+        "de": "Versiegelte Flächen mit Pararendzinen (und Lockersyroseme) aus Kippsubstraten (Sand, Bauschutt) über Schotter oder Niederungs- oder Flusssand",
+        "en": "Sealed surfaces with Pararendzinen (and loose syroseme) from Kippsubstraten (Sand, Bfromchutt) over Schotter oder Niederungs- oder Flusssand"
+      },
+      "pct": 0.1,
+      "value": 233.6
     }
   ],
   "source": "buek250",

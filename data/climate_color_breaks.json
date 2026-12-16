@@ -1,7 +1,7 @@
 {
   "_meta": {
     "clip_to": "data/nuts3_ll.geojson",
-    "computed_at": "2026-11-04T13:58:36.471861Z",
+    "computed_at": "2026-12-15T17:01:26.630808Z",
     "input_pattern": "data/climate_source/chelsa-{variable}-{period}.tif",
     "slugs": [
       "east-brandenburg",
@@ -28,7 +28,7 @@
         "#bb3f11"
       ],
       "per_ll_means": {
-        "east-brandenburg": 9.26845573370493,
+        "east-brandenburg": 9.377001233484553,
         "havelland": 9.487848792245558,
         "hessian-low-mountain": 8.604679800352773,
         "north-hessian-loess": 8.515730430203432,
@@ -58,7 +58,7 @@
           "#9f350e"
         ],
         "per_ll_means": {
-          "east-brandenburg": 2.6859855402591033,
+          "east-brandenburg": 2.6968656956464394,
           "havelland": 2.596379580771812,
           "hessian-low-mountain": 2.4587405292636433,
           "north-hessian-loess": 2.4797845036712682,
@@ -87,7 +87,7 @@
           "#9f350e"
         ],
         "per_ll_means": {
-          "east-brandenburg": 4.119157998921485,
+          "east-brandenburg": 4.1377072804079855,
           "havelland": 4.022289508798655,
           "hessian-low-mountain": 3.9314126494149524,
           "north-hessian-loess": 3.929853479509702,
@@ -105,9 +105,9 @@
     "baseline": {
       "breaks": [
         515.0,
-        601.0,
-        732.0,
-        822.0,
+        594.0,
+        706.0,
+        806.0,
         1329.0
       ],
       "colors": [
@@ -117,7 +117,7 @@
         "#00413f"
       ],
       "per_ll_means": {
-        "east-brandenburg": 573.8616120626901,
+        "east-brandenburg": 587.0286740583348,
         "havelland": 584.6279275768161,
         "hessian-low-mountain": 891.4282254191248,
         "north-hessian-loess": 804.949001671421,
@@ -147,7 +147,7 @@
           "#00312f"
         ],
         "per_ll_means": {
-          "east-brandenburg": 1.530098198322135,
+          "east-brandenburg": 1.464369260790117,
           "havelland": 1.2017339416969486,
           "hessian-low-mountain": 1.4327840544605777,
           "north-hessian-loess": 0.6836053743692616,
@@ -162,7 +162,7 @@
       "2071_2100": {
         "breaks": [
           0.5,
-          1.5,
+          2.0,
           2.5,
           3.0,
           3.5,
@@ -176,7 +176,7 @@
           "#00312f"
         ],
         "per_ll_means": {
-          "east-brandenburg": 3.047187641108407,
+          "east-brandenburg": 3.0912620214552713,
           "havelland": 2.5620457262348055,
           "hessian-low-mountain": 2.8296657558637204,
           "north-hessian-loess": 2.3142482229097006,
@@ -195,8 +195,8 @@
       "breaks": [
         155.0,
         185.0,
-        201.0,
-        220.0,
+        197.0,
+        217.0,
         297.0
       ],
       "colors": [
@@ -206,7 +206,7 @@
         "#00413f"
       ],
       "per_ll_means": {
-        "east-brandenburg": 185.86344775407673,
+        "east-brandenburg": 187.71407015257086,
         "havelland": 181.43360359015398,
         "hessian-low-mountain": 226.36658241212044,
         "north-hessian-loess": 226.4594595376267,
@@ -223,10 +223,10 @@
         "breaks": [
           -8.5,
           -7.0,
-          -6.0,
           -5.5,
           -5.0,
-          -4.5
+          -4.5,
+          -4.0
         ],
         "colors": [
           "#00b3ad",
@@ -236,7 +236,7 @@
           "#00312f"
         ],
         "per_ll_means": {
-          "east-brandenburg": -4.698798647425408,
+          "east-brandenburg": -4.658733495742034,
           "havelland": -4.600711735284843,
           "hessian-low-mountain": -5.762276635063962,
           "north-hessian-loess": -5.555311113211654,
@@ -251,10 +251,10 @@
       "2071_2100": {
         "breaks": [
           -12.5,
-          -10.0,
-          -9.0,
+          -9.5,
           -8.5,
-          -6.0,
+          -8.0,
+          -5.5,
           -4.5
         ],
         "colors": [
@@ -265,7 +265,7 @@
           "#00312f"
         ],
         "per_ll_means": {
-          "east-brandenburg": -5.1434652926155024,
+          "east-brandenburg": -5.234894239011852,
           "havelland": -6.364141536560713,
           "hessian-low-mountain": -8.630132406247693,
           "north-hessian-loess": -8.68129283374031,
@@ -283,9 +283,9 @@
     "baseline": {
       "breaks": [
         1154.0,
-        1736.0,
-        1886.0,
-        2027.0,
+        1758.0,
+        1939.0,
+        2043.0,
         2323.0
       ],
       "colors": [
@@ -295,7 +295,7 @@
         "#bb3f11"
       ],
       "per_ll_means": {
-        "east-brandenburg": 2011.0028955409362,
+        "east-brandenburg": 2040.7813758411626,
         "havelland": 2033.0731225044437,
         "hessian-low-mountain": 1770.6176021912654,
         "north-hessian-loess": 1737.8724602862858,
@@ -311,10 +311,10 @@
       "2041_2070": {
         "breaks": [
           551.0,
-          617.0,
-          630.0,
-          644.0,
-          656.0,
+          620.0,
+          634.0,
+          650.0,
+          668.0,
           728.0
         ],
         "colors": [
@@ -325,7 +325,7 @@
           "#9f350e"
         ],
         "per_ll_means": {
-          "east-brandenburg": 658.6381803300984,
+          "east-brandenburg": 666.3009144324192,
           "havelland": 653.83200053591,
           "hessian-low-mountain": 620.5214612481121,
           "north-hessian-loess": 618.4386559482851,
@@ -340,10 +340,10 @@
       "2071_2100": {
         "breaks": [
           946.0,
-          1076.0,
-          1099.0,
-          1122.0,
-          1141.0,
+          1080.0,
+          1105.0,
+          1133.0,
+          1151.0,
           1255.0
         ],
         "colors": [
@@ -354,7 +354,7 @@
           "#9f350e"
         ],
         "per_ll_means": {
-          "east-brandenburg": 1134.7418047272483,
+          "east-brandenburg": 1147.913876751178,
           "havelland": 1138.8880526731216,
           "hessian-low-mountain": 1084.7148938718005,
           "north-hessian-loess": 1076.9650175724323,
