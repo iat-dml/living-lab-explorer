@@ -10,12 +10,12 @@ from shapely.geometry import box
 
 from conftest import LL_SLUGS, repo_root
 
-# Must match fetch_destatis.py's ALL_NUTS3 / LL_NUTS3.
-DESTATIS_ALL_NUTS3 = [
-    "DE409", "DE40A", "DE40B", "DE40C", "DE408", "DE734", "DE737",
-    "DE721", "DE722", "DE723", "DE724", "DE725", "DE71D",
-    "DEB11", "DEB17", "DEB1A", "DEB1D", "DEB3J",
-]
+
+def ll_content_nuts3() -> dict[str, list[str]]:
+    """slug -> NUTS3 codes from data/ll_content.json, the source fetch_destatis.py reads."""
+    path = repo_root() / "data" / "ll_content.json"
+    content = json.loads(path.read_text(encoding="utf-8"))
+    return {slug: entry["nuts3"] for slug, entry in content.items()}
 
 
 def load_sources() -> dict:
@@ -260,7 +260,18 @@ def test_destatis_nuts3_fixture_exists_and_matches_codes() -> None:
     with path.open("r", encoding="utf-8") as handle:
         data = json.load(handle)
 
-    assert set(data.keys()) == set(DESTATIS_ALL_NUTS3)
+    expected = {code for codes in ll_content_nuts3().values() for code in codes}
+    assert set(data.keys()) == expected
+
+
+def test_destatis_ll_aggregates_match_ll_content_codes() -> None:
+    """Each LL's statistics must be aggregated over the Kreise its boundary is drawn from."""
+    path = repo_root() / "data" / "destatis_ll.json"
+    with path.open("r", encoding="utf-8") as handle:
+        data = json.load(handle)
+
+    for slug, codes in ll_content_nuts3().items():
+        assert data[slug]["nuts3_codes"] == codes, slug
 
 
 def test_destatis_ll_fixture_exists_and_matches_slugs() -> None:

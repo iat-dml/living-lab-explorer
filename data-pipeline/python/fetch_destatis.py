@@ -48,13 +48,21 @@ PASSWORD = os.environ.get("DESTATIS_API_TOKEN", "")
 if not USERNAME or not PASSWORD:
     raise SystemExit("[error] DESTATIS_USERNAME or DESTATIS_API_TOKEN not set in .env")
 
-LL_NUTS3: dict[str, list[str]] = {
-    "east-brandenburg":     ["DE409", "DE40A", "DE40B", "DE40C"],
-    "havelland": ["DE408"],
-    "north-hessian-loess":  ["DE734", "DE737"],
-    "hessian-low-mountain": ["DE721", "DE722", "DE723", "DE724", "DE725"],
-    "rheingau":             ["DE71D", "DEB11", "DEB17", "DEB1A", "DEB1D", "DEB3J"],
-}
+CONTENT_FILE = DATA / "ll_content.json"
+
+
+def load_ll_nuts3() -> dict[str, list[str]]:
+    """slug -> NUTS3 codes, read from the human-owned content file (never written here).
+
+    This used to be a hardcoded copy, which silently went stale when ll_content.json's codes
+    were corrected on 2026-08-19: boundaries and maps moved to the new codes while these
+    statistics kept aggregating the old ones.
+    """
+    content = json.loads(CONTENT_FILE.read_text(encoding="utf-8"))
+    return {slug: entry["nuts3"] for slug, entry in content.items()}
+
+
+LL_NUTS3: dict[str, list[str]] = load_ll_nuts3()
 ALL_NUTS3: list[str] = sorted({c for codes in LL_NUTS3.values() for c in codes})
 
 # Verified empirically against the live GENESIS-Online API on 2026-07-24 (Task 2, 04-01-PLAN.md):
@@ -63,6 +71,12 @@ ALL_NUTS3: list[str] = sorted({c for codes in LL_NUTS3.values() for c in codes})
 # table 12411KJ002 (population) via data/cubefile and cross-checking catalogue/values for
 # the "KREISE" classifying variable against each NUTS3 code's NAME_LATN in
 # data/nuts3_ll.geojson.
+#
+# This is a lookup table of every Kreis the Living Labs use or have used, not the list of
+# active codes: entries no current LL uses (e.g. DE40A, DE40B, DE721, DE724 after the
+# 2026-08-19 correction) stay so that Regionalstatistik.de requests keep caching them and a
+# code can be re-added to ll_content.json without a --force re-download. Only ALL_NUTS3
+# reaches the outputs.
 NUTS3_TO_AGS: dict[str, str] = {
     "DE409": "12064",  # Maerkisch-Oderland, Landkreis
     "DE40A": "12065",  # Oberhavel, Landkreis
@@ -83,7 +97,12 @@ NUTS3_TO_AGS: dict[str, str] = {
     "DEB1D": "07140",  # Rhein-Hunsrueck-Kreis
     "DEB3J": "07339",  # Mainz-Bingen, Landkreis
 }
-assert set(NUTS3_TO_AGS) == set(ALL_NUTS3), "NUTS3_TO_AGS must cover every code in ALL_NUTS3"
+_missing_ags = sorted(set(ALL_NUTS3) - set(NUTS3_TO_AGS))
+if _missing_ags:
+    raise SystemExit(
+        f"[error] ll_content.json uses NUTS3 codes with no AGS entry in NUTS3_TO_AGS: {_missing_ags}. "
+        "Add each one's 5-digit Kreis key (Amtlicher Gemeindeschluessel) to the table."
+    )
 
 GENESIS_BASE = "https://genesis.destatis.de/genesisWS/rest/2020"
 # D-15: separate regional-statistics platform, only used as a fallback host for curated
